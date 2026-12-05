@@ -1,3 +1,5 @@
+# Leaden Echo
+
 ## Background
 The idea for this project arose for me about seven years ago, while I was writing poems for my undergraduate thesis. As a life-long musician and student of English literature, I held the conviction that poetry and music were sister arts, and I set out to write poems that explored that relationship as I saw it. I studied William Carlos Williams’ American measure, which was Williams’ attempt to write a poetic meter (for lack of a better term) that approximated the natural rhythms of American speech. He did so in a reaction to “the rigidity of the poetic foot,” which he believed was limiting [(Williams)](https://www.poetryfoundation.org/articles/69393/the-poem-as-a-field-of-action).
 <br><br>
