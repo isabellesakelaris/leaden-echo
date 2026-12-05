@@ -25,22 +25,22 @@ The data as interpreted by Prosodic suggests that Gerard Manley Hopkins used irr
 <br><br>
 More specifically, Prosodic shows:
 <br><br>
-- Hopkins’ mostly wrote in pentameter, or five di-syllabic feet (ten syllables) per line.
+Hopkins mostly wrote in pentameter, or five di-syllabic feet (ten syllables) per line.
 ![a scatter plot showing the number of feet and number of lines per poem](/assets/feet_line_count.png)
 <br>
-- The shortest line in Hopkins’ body of work was one foot, or two syllables (likely “Praise him,” from “Pied Beauty”—more on that in a moment.
+The shortest line in Hopkins’ body of work was one foot, or two syllables (likely “Praise him,” from “Pied Beauty”—more on that in a moment.
 <br><br>
-- The longest line in Hopkins’ body of work was nine feet, or 18 syllables. However, it is worth noting that after 18 syllables, Prosodic reverts to line-part analysis, so it could be that 18 is the maximum number of syllables Prosodic will record as syllables.
+The longest line in Hopkins’ body of work was nine feet, or 18 syllables. However, it is worth noting that after 18 syllables, Prosodic reverts to line-part analysis, so it could be that 18 is the maximum number of syllables Prosodic will record as syllables.
 <br><br>
-- The most common foot type in Hopkins’ poetry was the iamb (unstressed-stressed), followed by the trochee (stressed-unstressed).
+The most common foot type in Hopkins’ poetry was the iamb (unstressed-stressed), followed by the trochee (stressed-unstressed).
 <br><br>
-- His most common meter was iambic pentameter.
+His most common meter was iambic pentameter.
 <br><br>
-- However, 92% of Hopkins’ poems included at least one irregular foot, with irregular defined as a spondee, bacchius, or antibacchius.
+However, 92% of Hopkins’ poems included at least one irregular foot, with irregular defined as a spondee, bacchius, or antibacchius.
 <br><br>
 ![a pie chart showing that 92% of poems had an irregular lines](/assets/irregular_poems.png) 
 <br><br>
-- Those irregular lines make up approximately 12% of all lines in his body of work.
+Those irregular lines make up approximately 12% of all lines in his body of work.
 <br><br>
 ![a pie chart showgin that 12% of lines had an irregular rhythm](/assets/irregular_lines.png) 
 <br><br>
