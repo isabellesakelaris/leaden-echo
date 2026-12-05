@@ -28,19 +28,19 @@ The data as interpreted by Prosodic suggests that Gerard Manley Hopkins used irr
 \\
 More specifically, Prosodic shows:
 - Hopkins’ mostly wrote in pentameter, or five di-syllabic feet (ten syllables) per line.
------image here------
+![a scatter plot showing the number of feet and number of lines per poem](/assets/feet_line_count.png) 
 - The shortest line in Hopkins’ body of work was one foot, or two syllables (likely “Praise him,” from “Pied Beauty”—more on that in a moment.
 - The longest line in Hopkins’ body of work was nine feet, or 18 syllables. However, it is worth noting that after 18 syllables, Prosodic reverts to line-part analysis, so it could be that 18 is the maximum number of syllables Prosodic will record as syllables.
 - The most common foot type in Hopkins’ poetry was the iamb (unstressed-stressed), followed by the trochee (stressed-unstressed).
 - His most common meter was iambic pentameter.
 - However, 92% of Hopkins’ poems included at least one irregular foot, with irregular defined as a spondee, bacchius, or antibacchius.
-------image here-------
+![a pie chart showing that 92% of poems had an irregular lines](irregular_poems.png) 
 - Those irregular lines make up approximately 12% of all lines in his body of work.
-------image here--------
+![a pie chart showgin that 12% of lines had an irregular rhythm](irregular_lines.png) 
 \\
 However, scanning a poem by hand makes clear that Prosodic may underestimate the number of irregular feet in a line—perhaps by design; with an admittedly cloudy understanding of the math behind the program, I hypothesize that the “best” parse of a line may be biased toward the most normal parse of the line. What follows is Prosodic’s “best” scan of Hopkins’ “Pied Beauty,” which is widely believed to be written using sprung rhythm, compared to my own manual scan. Where my opinion diverges from the program’s, I’ve highlighted the text in blue. Syllables in capital letters mark a stressed syllable. Note that Prosodic’s version is stripped of white space and punctuation, which greatly influenced my own scan of the poem.
 \\
-Image 1, image 2
+![Prosodic's version of the scan](prosodic_version.png) ![my version of the scan](image.png) 
 \\
 Below, you will also find a reading of the poem. I encourage you to listen to it as you read the different scans to see how they align or diverge from the spoken performance.
 \\
