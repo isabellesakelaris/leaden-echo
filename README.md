@@ -46,7 +46,11 @@ Those irregular lines make up approximately 12% of all lines in his body of work
 <br><br>
 However, scanning a poem by hand makes clear that Prosodic may underestimate the number of irregular feet in a line—perhaps by design; with an admittedly cloudy understanding of the math behind the program, I hypothesize that the “best” parse of a line may be biased toward the most normal parse of the line. What follows is Prosodic’s “best” scan of Hopkins’ “Pied Beauty,” which is widely believed to be written using sprung rhythm, compared to my own manual scan. Where my opinion diverges from the program’s, I’ve highlighted the text in blue. Syllables in capital letters mark a stressed syllable. Note that Prosodic’s version is stripped of white space and punctuation, which greatly influenced my own scan of the poem.
 <br><br>
-![Prosodic's version of the scan](assets/prosodic_version.png) ![my version of the scan](assets/my_version.png) 
+### Prosodic's version of the scan
+![Prosodic's version of the scan](assets/prosodic_version.png)
+<br><br>
+### My scan
+![my version of the scan](assets/my_version.png) 
 <br><br>
 Below, you will also find a reading of the poem. I encourage you to listen to it as you read the different scans to see how they align or diverge from the spoken performance.
 <br><br>
