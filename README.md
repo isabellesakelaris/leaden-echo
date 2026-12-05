@@ -37,11 +37,11 @@ Scanning a poem by hand makes it clear that Prosodic may underestimate the numbe
 <br><br>
 Prosodic's version of the scan
 <br>
-<img src="assets/prosodic_version" alt="Prosodic's version of the scan" width="600">
+<img src="assets/prosodic_version.png" alt="Prosodic's version of the scan" width="600">
 <br><br>
 My scan
 <br>
-<img src="assets/my_version" alt="My version of the scan" width="600">
+<img src="assets/my_version.png" alt="My version of the scan" width="600">
 <br><br>
 Below, you will also find a reading of the poem. I encourage you to listen to it as you read the different scans to see how they align or diverge from the spoken performance.
 <br><br>
