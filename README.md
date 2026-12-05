@@ -46,6 +46,6 @@ My scan
 <br><br>
 Below, you will also find a reading of the poem. I encourage you to listen to it as you read the different scans to see how they align or diverge from the spoken performance.
 <br><br>
-[[Media:(https://www.poetryfoundation.org/poems/44399/pied-beauty)|thumb|600px|Pied Beauty]]
+[[Audio:assets/Pied Beauty.m4a|thumb|600px|Pied Beauty]]
 <br><br>
 Overall, I found using code to analyze poetry a worthwhile exercise, and an interesting one. I feel I have a better understanding of the shape, if you will, of Hopkins’ poems—largely consistent in length and foot-type, often employing irregular rhythms for expressive effect. I also feel I have a renewed appreciation for the practices of close-reading and scansion, which are difficult if not impossible to replicate with machines. That said, my understanding of scansion was certainly enriched by the comparison of the mathematically sound scan of a Hopkins poem against my own.
