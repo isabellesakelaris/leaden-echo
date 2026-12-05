@@ -2,7 +2,7 @@
 # Jekyll builds the site from this repo (run by .github/workflows/pages.yml).
 # README.md becomes the home page, and links to other .md files are
 # rewritten to their .html versions when the site is built.
-title: Leaden Echoes
+title: Leaden Echo
 description: Isabelle Sakelaris
 
 # The notebook/ folder is built separately by JupyterLite (see
@@ -18,7 +18,3 @@ titles_from_headings:
 # Theme: keep exactly one "theme:" line uncommented.
 # To switch, add a # in front of the current theme and remove the # from another.
 theme: minima
-# theme: jekyll-theme-minimal
-# theme: jekyll-theme-dinky
-# theme: jekyll-theme-tactile
-# theme: jekyll-theme-slate
