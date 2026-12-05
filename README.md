@@ -26,7 +26,7 @@ The data as interpreted by Prosodic suggests that Gerard Manley Hopkins used irr
 More specifically, Prosodic shows:
 <br><br>
 Hopkins mostly wrote in pentameter, or five di-syllabic feet (ten syllables) per line.
-![a scatter plot showing the number of feet and number of lines per poem](/assets/feet_line_count.png)
+![a scatter plot showing the number of feet and number of lines per poem](assets/feet_line_count.png)
 <br>
 The shortest line in Hopkins’ body of work was one foot, or two syllables (likely “Praise him,” from “Pied Beauty”—more on that in a moment.
 <br><br>
@@ -38,7 +38,7 @@ His most common meter was iambic pentameter.
 <br><br>
 However, 92% of Hopkins’ poems included at least one irregular foot, with irregular defined as a spondee, bacchius, or antibacchius.
 <br><br>
-![a pie chart showing that 92% of poems had an irregular lines](/assets/irregular_poems.png) 
+![a pie chart showing that 92% of poems had an irregular lines](assets/irregular_poems.png) 
 <br><br>
 Those irregular lines make up approximately 12% of all lines in his body of work.
 <br><br>
@@ -46,7 +46,7 @@ Those irregular lines make up approximately 12% of all lines in his body of work
 <br><br>
 However, scanning a poem by hand makes clear that Prosodic may underestimate the number of irregular feet in a line—perhaps by design; with an admittedly cloudy understanding of the math behind the program, I hypothesize that the “best” parse of a line may be biased toward the most normal parse of the line. What follows is Prosodic’s “best” scan of Hopkins’ “Pied Beauty,” which is widely believed to be written using sprung rhythm, compared to my own manual scan. Where my opinion diverges from the program’s, I’ve highlighted the text in blue. Syllables in capital letters mark a stressed syllable. Note that Prosodic’s version is stripped of white space and punctuation, which greatly influenced my own scan of the poem.
 <br><br>
-![Prosodic's version of the scan](/assets/prosodic_version.png) ![my version of the scan](/assets/my_version.png) 
+![Prosodic's version of the scan](assets/prosodic_version.png) ![my version of the scan](assets/my_version.png) 
 <br><br>
 Below, you will also find a reading of the poem. I encourage you to listen to it as you read the different scans to see how they align or diverge from the spoken performance.
 <br><br>
