@@ -1,3 +1,8 @@
-# Works Cited and Acknowledgements
-
-Here I will thank my classmates and professor for their help workshopping my project. I will also thank the people who contirbute recordings of the poems (if I don't just do it myself). Additionally, I will point readers to Prosodic and Project Gutenberg.
+# Works Cited
+Hopkins, G. M. (2007). ***The Project Gutenberg eBook of Poems of Gerard Manley Hopkins*** (R. Bridges, Ed.). https://www.gutenberg.org/cache/epub/22403/pg22403-images.html
+\\
+Ryan Heuser, Josh Falk, Arto Anttila, & Sam Bowman. (2026, July). ***Prosodic: A metrical-phonological parser, written in Python. For English and Finnish, with flexible language support***. GitHub. https://github.com/quadrismegistus/prosodic
+\\
+***Sprung rhythm***. (2024). The Poetry Foundation. https://www.poetryfoundation.org/education/glossary/sprung-rhythm
+\\
+William Carlos Williams. (2020). ***The poem as a field of action by William Carlos Williams***. Poetry Foundation. https://www.poetryfoundation.org/articles/69393/the-poem-as-a-field-of-action
