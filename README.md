@@ -23,7 +23,7 @@ For the most part, my findings validated my hypothesis: that programming is usef
 <br><br>
 Prosodic shows that Hopkins frequently wrote in pentameter, or a ten-syllable line with five feet per line. The shortest line in Hopkins’ body of work was one foot, or two syllables (likely “Praise him,” from “Pied Beauty”—more on that in a moment). The longest line in Hopkins’ body of work was nine feet, or 18 syllables. However, it is worth noting that after 18 syllables, Prosodic reverts to line-part analysis, so it could be that 18 is the maximum number of syllables Prosodic will record.
 <br><br>
-This scatter plot shows the number of feet per line and lines per poem in Hopkins' work.
+This scatter plot shows the number of feet per line.
 <img src="assets/feet_line_count.png" alt="a scatter plot showing the number of feet and number of lines per poem" width="600">
 <br><br>
 In addition to the count of feet per line and lines per poem, I also looked into foot type. The most common foot type in Hopkins’ poetry, according to Prosodic, was the iamb (unstressed-stressed), followed by the trochee (stressed-unstressed). It follows that Prosodic found most Hopkins poems were written in iambic pentameter (ten-syllable lines with iambs as the dominant foot type). However, 92% of Hopkins’ poems included at least one irregular foot, where irregular is defined as containing a spondee, bacchius, or antibacchius. 
